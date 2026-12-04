@@ -22,9 +22,9 @@ DermaLens lets a user upload or capture a skin image and receive a preliminary m
 
 The separate [AWS Terraform repository](https://github.com/syedabrar-dev/rosacea-app-aws-terraform) contains the cloud deployment infrastructure for this application.
 
-## Live demo and video demonstration
+## Demo
 
-- **Live demo:** [Open DermaLens](https://d2hb36ixmu1bhz.cloudfront.net) — the URL used for the deployed demo; it may be offline if the AWS resources have been removed.
+- **Live demo:** Taken down to avoid ongoing AWS costs. Run the application locally using the instructions below.
 - **Video walkthrough:** [Watch the DermaLens walkthrough](docs/dermalens-demo.mp4)
 
 ## Application screenshots

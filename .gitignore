@@ -6,3 +6,10 @@ dist/
 data/
 .DS_Store
 test/
+# Terraform-generated artifacts and local deployment variables
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
