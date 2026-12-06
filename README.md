@@ -25,7 +25,9 @@ The separate [AWS Terraform repository](https://github.com/syedabrar-dev/rosacea
 ## Demo
 
 - **Live demo:** Taken down to avoid ongoing AWS costs. Run the application locally using the instructions below.
-- **Video walkthrough:** [Watch the DermaLens walkthrough](docs/dermalens-demo.mp4)
+- **Video walkthrough:** Play the preview below, or [download the MP4](docs/dermalens-demo.mp4).
+
+https://github.com/user-attachments/assets/ab978ec0-3d16-48b3-9ab7-c752c4f5c74c
 
 ## Application screenshots
 
